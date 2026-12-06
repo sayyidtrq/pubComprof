@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getCategories } from "@/lib/catalog";
 
-const base = "https://pub-comprof.vercel.app";
+const base = "https://pangudiutamaberjaya.com";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const categories = await getCategories();

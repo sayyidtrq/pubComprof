@@ -17,7 +17,7 @@ const hanken = Hanken_Grotesk({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://pub-comprof.vercel.app"),
+  metadataBase: new URL("https://pangudiutamaberjaya.com"),
   title: {
     default: `${site.name}: ${site.tagline}`,
     template: `%s · ${site.name}`,
